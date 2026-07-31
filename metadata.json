@@ -1,0 +1,6 @@
+{
+  "name": "NovaVoice - AI Voice Assistant & Arduino Controller",
+  "description": "A production-ready Python AI Voice Assistant with Arduino USB Serial hardware control, featuring live web simulator, terminal monitor, and complete source codebase.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
